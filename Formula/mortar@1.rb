@@ -5,20 +5,20 @@
 class MortarAT1 < Formula
   desc "Mortar - build and deploy your applications easy as eating a piece of cake"
   homepage "https://github.com/bucketplace/mortar"
-  version "1.7.13"
+  version "1.7.14"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://nexus.co-workerhou.se/repository/raw-tool-releases/homebrew/platform/mortar/1.7.13/mortar_Darwin_x86_64.tar.gz", using: CurlDownloadStrategy
-      sha256 "7368643945bf5331423275a65e46de6cfc0ee47b857cb66ba9e49f5c44dd971d"
+      url "https://nexus.co-workerhou.se/repository/raw-tool-releases/homebrew/platform/mortar-api/1.7.14/mortar-api_Darwin_x86_64.tar.gz", using: CurlDownloadStrategy
+      sha256 "a8f2d70976b65e091b9ac54473642a34e513aa6da657b82a0074401d54fe91c1"
 
       define_method(:install) do
         bin.install "mortar"
       end
     end
     if Hardware::CPU.arm?
-      url "https://nexus.co-workerhou.se/repository/raw-tool-releases/homebrew/platform/mortar/1.7.13/mortar_Darwin_arm64.tar.gz", using: CurlDownloadStrategy
-      sha256 "ebe536a752190fa15ce88bc912e14221c1b4280b5eeef17dbdfc7284da87d3fd"
+      url "https://nexus.co-workerhou.se/repository/raw-tool-releases/homebrew/platform/mortar-api/1.7.14/mortar-api_Darwin_arm64.tar.gz", using: CurlDownloadStrategy
+      sha256 "fae7d007b4dba3a1e79e2cca9262af9f15bd8c246417fb5ac71cd3a6280bb4c7"
 
       define_method(:install) do
         bin.install "mortar"
@@ -28,15 +28,15 @@ class MortarAT1 < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://nexus.co-workerhou.se/repository/raw-tool-releases/homebrew/platform/mortar/1.7.13/mortar_Linux_x86_64.tar.gz", using: CurlDownloadStrategy
-      sha256 "1c6c6239ed23d1d670b9cfc1008541ac69b39e18a964bd30ae3d0e2e23c4dd91"
+      url "https://nexus.co-workerhou.se/repository/raw-tool-releases/homebrew/platform/mortar-api/1.7.14/mortar-api_Linux_x86_64.tar.gz", using: CurlDownloadStrategy
+      sha256 "9838564433957a5f31ab92c6148071fb59c04ef6404a1ad6d56d48f78e65b1d8"
       define_method(:install) do
         bin.install "mortar"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://nexus.co-workerhou.se/repository/raw-tool-releases/homebrew/platform/mortar/1.7.13/mortar_Linux_arm64.tar.gz", using: CurlDownloadStrategy
-      sha256 "e86058b2d3e6812fc888497a40524ae3536bd38bc41009eb0f08ca4654a94307"
+      url "https://nexus.co-workerhou.se/repository/raw-tool-releases/homebrew/platform/mortar-api/1.7.14/mortar-api_Linux_arm64.tar.gz", using: CurlDownloadStrategy
+      sha256 "55e55d72c142edaff1e9d431d889e87ce8f53f49dbc1f931880339658e72addf"
       define_method(:install) do
         bin.install "mortar"
       end
