@@ -1,20 +1,20 @@
 class OligoCliAT2 < Formula
   desc "O!Ligo CLI - open O!Ligo apps on the latest harness"
   homepage "https://github.com/bucketplace"
-  version "2.0.4"
+  version "2.0.5"
 
   on_macos do
     on_arm do
-      url "https://nexus.co-workerhou.se/repository/raw-tool-releases/homebrew/cli/oligo-cli/2.0.4/oligo-cli_darwin_arm64.tar.gz", using: CurlDownloadStrategy
-      sha256 "30c09e9bf94355b40bff1b17cd51e98b573df0303751f6437f626d5f0ddf0668"
+      url "https://nexus.co-workerhou.se/repository/raw-tool-releases/homebrew/cli/oligo-cli/2.0.5/oligo-cli_darwin_arm64.tar.gz", using: CurlDownloadStrategy
+      sha256 "a9517965584f4956f84fb372dd577e75f52106350663fa8006491b5f9370d605"
 
       def install
         bin.install "oligo"
       end
     end
     on_intel do
-      url "https://nexus.co-workerhou.se/repository/raw-tool-releases/homebrew/cli/oligo-cli/2.0.4/oligo-cli_darwin_amd64.tar.gz", using: CurlDownloadStrategy
-      sha256 "01f85b9da2f93ad209bb275303ecfd4766438ddf71d112e954e3f185fe41541c"
+      url "https://nexus.co-workerhou.se/repository/raw-tool-releases/homebrew/cli/oligo-cli/2.0.5/oligo-cli_darwin_amd64.tar.gz", using: CurlDownloadStrategy
+      sha256 "c6fb1f3fddb12548cf89b1db3a59c110fbdf0a3c1fc0d9069c25e027af25f4a0"
 
       def install
         bin.install "oligo"
@@ -24,16 +24,16 @@ class OligoCliAT2 < Formula
 
   on_linux do
     on_intel do
-      url "https://nexus.co-workerhou.se/repository/raw-tool-releases/homebrew/cli/oligo-cli/2.0.4/oligo-cli_linux_amd64.tar.gz", using: CurlDownloadStrategy
-      sha256 "24cd80062dba29b7cd747de907bd133934347cb214d0ececb2b7e0e4f145616a"
+      url "https://nexus.co-workerhou.se/repository/raw-tool-releases/homebrew/cli/oligo-cli/2.0.5/oligo-cli_linux_amd64.tar.gz", using: CurlDownloadStrategy
+      sha256 "c549794b0ca27a1b3dda853bef38835a73bded6e8fc462be82da433f48070d88"
 
       def install
         bin.install "oligo"
       end
     end
     on_arm do
-      url "https://nexus.co-workerhou.se/repository/raw-tool-releases/homebrew/cli/oligo-cli/2.0.4/oligo-cli_linux_arm64.tar.gz", using: CurlDownloadStrategy
-      sha256 "419bbf4789cedf741bd48d8f8b35f05fe6db9d5dbaf776d7e0ed8c1a3f28ef9d"
+      url "https://nexus.co-workerhou.se/repository/raw-tool-releases/homebrew/cli/oligo-cli/2.0.5/oligo-cli_linux_arm64.tar.gz", using: CurlDownloadStrategy
+      sha256 "1b898a1760708650d253de03f1475b5caa8e24eb7eb76e15940c98b0d7a3e8c4"
 
       def install
         bin.install "oligo"
