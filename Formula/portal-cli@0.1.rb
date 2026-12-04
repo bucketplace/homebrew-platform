@@ -1,20 +1,20 @@
 class PortalCliAT01 < Formula
   desc "Portal CLI - dev-portal command-line tool for humans and AI agents"
   homepage "https://github.com/bucketplace"
-  version "0.1.86"
+  version "0.1.87"
 
   on_macos do
     on_arm do
-      url "https://nexus.co-workerhou.se/repository/raw-tool-releases/homebrew/cli/portal-cli/0.1.86/portal-cli_darwin_arm64.tar.gz", using: CurlDownloadStrategy
-      sha256 "b432aab10ac89aad0bd5b1d8a163de72f2800ebc1eef68715003d721c84e83e7"
+      url "https://nexus.co-workerhou.se/repository/raw-tool-releases/homebrew/cli/portal-cli/0.1.87/portal-cli_darwin_arm64.tar.gz", using: CurlDownloadStrategy
+      sha256 "b3a713b85a1386aa00d8f9026cca7f9491a2bce6095f12ce80c01b0554524be8"
 
       def install
         bin.install "portal"
       end
     end
     on_intel do
-      url "https://nexus.co-workerhou.se/repository/raw-tool-releases/homebrew/cli/portal-cli/0.1.86/portal-cli_darwin_amd64.tar.gz", using: CurlDownloadStrategy
-      sha256 "a0fe16dd1f044af5744b9ed15375f1da9f3ad5aebe48bce1003aa59764300856"
+      url "https://nexus.co-workerhou.se/repository/raw-tool-releases/homebrew/cli/portal-cli/0.1.87/portal-cli_darwin_amd64.tar.gz", using: CurlDownloadStrategy
+      sha256 "4a8a89ffe2d67c79fb30c0a39fca5c6124196394dfd556c6ac837adf495e7da1"
 
       def install
         bin.install "portal"
@@ -24,16 +24,16 @@ class PortalCliAT01 < Formula
 
   on_linux do
     on_intel do
-      url "https://nexus.co-workerhou.se/repository/raw-tool-releases/homebrew/cli/portal-cli/0.1.86/portal-cli_linux_amd64.tar.gz", using: CurlDownloadStrategy
-      sha256 "c9848967a3e9ee22b4b5961badf4d6cf5b3d2fbb678490c179d1b2ffcab341dc"
+      url "https://nexus.co-workerhou.se/repository/raw-tool-releases/homebrew/cli/portal-cli/0.1.87/portal-cli_linux_amd64.tar.gz", using: CurlDownloadStrategy
+      sha256 "d8c1af36731a9d377aea49d984cc7be716a6f794cfb99eadcc158812308b6c21"
 
       def install
         bin.install "portal"
       end
     end
     on_arm do
-      url "https://nexus.co-workerhou.se/repository/raw-tool-releases/homebrew/cli/portal-cli/0.1.86/portal-cli_linux_arm64.tar.gz", using: CurlDownloadStrategy
-      sha256 "72f8f89e97ea7a35530bba6e1acc3c1782bf1da6eed80c667377b42896a333ff"
+      url "https://nexus.co-workerhou.se/repository/raw-tool-releases/homebrew/cli/portal-cli/0.1.87/portal-cli_linux_arm64.tar.gz", using: CurlDownloadStrategy
+      sha256 "b6845dcb78cb5219410c41d2a78cce17042293d811c8c1e569c9b732ff3b667b"
 
       def install
         bin.install "portal"
