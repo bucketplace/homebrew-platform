@@ -1,22 +1,22 @@
 class Cdctl < Formula
   desc "CD pipeline CLI tool"
   homepage "https://github.com/bucketplace"
-  version "1.6.86"
+  version "1.6.87"
   depends_on "awscli"
   depends_on "jq"
 
   on_macos do
     on_arm do
-      url "https://nexus.co-workerhou.se/repository/raw-tool-releases/homebrew/cli/cdctl/1.6.86/cdctl_darwin_arm64.tar.gz", using: CurlDownloadStrategy
-      sha256 "937500dfac9b8dadc5f3b53f4115275e418956fe73ee411fd57d13806f6b241c"
+      url "https://nexus.co-workerhou.se/repository/raw-tool-releases/homebrew/cli/cdctl/1.6.87/cdctl_darwin_arm64.tar.gz", using: CurlDownloadStrategy
+      sha256 "d79aa5ac69cb7e49e9f859ff63d6e72b23c758db55ee6cc35677eb1175f3a7cc"
 
       def install
         bin.install "cdctl"
       end
     end
     on_intel do
-      url "https://nexus.co-workerhou.se/repository/raw-tool-releases/homebrew/cli/cdctl/1.6.86/cdctl_darwin_amd64.tar.gz", using: CurlDownloadStrategy
-      sha256 "1be735bd0e707af53a9f2202b50056ea3396dc3958a4860e883e12949d05427b"
+      url "https://nexus.co-workerhou.se/repository/raw-tool-releases/homebrew/cli/cdctl/1.6.87/cdctl_darwin_amd64.tar.gz", using: CurlDownloadStrategy
+      sha256 "6ec55d05170ac27ebc1e885b5b759b81b20667f38924b1281b12a0f59b1d0320"
 
       def install
         bin.install "cdctl"
@@ -26,16 +26,16 @@ class Cdctl < Formula
 
   on_linux do
     on_intel do
-      url "https://nexus.co-workerhou.se/repository/raw-tool-releases/homebrew/cli/cdctl/1.6.86/cdctl_linux_amd64.tar.gz", using: CurlDownloadStrategy
-      sha256 "fc2609524431bab3db8aa40e8cf2b858ba21bf0518db8f62e8ef50e4eecd744c"
+      url "https://nexus.co-workerhou.se/repository/raw-tool-releases/homebrew/cli/cdctl/1.6.87/cdctl_linux_amd64.tar.gz", using: CurlDownloadStrategy
+      sha256 "bdb3b9617757ae89ddfeb4e08cd2dae3b43198bab436ed6eefef81276cd35308"
 
       def install
         bin.install "cdctl"
       end
     end
     on_arm do
-      url "https://nexus.co-workerhou.se/repository/raw-tool-releases/homebrew/cli/cdctl/1.6.86/cdctl_linux_arm64.tar.gz", using: CurlDownloadStrategy
-      sha256 "10dd86ba7a1c608adbac7774a20963bf95765bfef5cd8de6d47f6afbca329344"
+      url "https://nexus.co-workerhou.se/repository/raw-tool-releases/homebrew/cli/cdctl/1.6.87/cdctl_linux_arm64.tar.gz", using: CurlDownloadStrategy
+      sha256 "e63cbced82cfac4a2b9235155e11c0a132ed43a46c4167355d44ddd5d78e0238"
 
       def install
         bin.install "cdctl"
