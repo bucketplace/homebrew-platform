@@ -1,12 +1,12 @@
 class PipesynthNightly < Formula
   desc "cd-pipeline 정의로 GoCD 설정을 생성하는 도구 (git-api hook 용)"
   homepage "https://github.com/bucketplace"
-  version "0.0.6-3"
+  version "0.0.7-4"
 
   on_macos do
     on_arm do
-      url "https://nexus.co-workerhou.se/repository/raw-tool-releases/homebrew/cli/pipesynth/0.0.6-3/pipesynth_darwin_arm64.tar.gz", using: CurlDownloadStrategy
-      sha256 "b221a4ce11dc0ed34e98c59ca293045d0f9c6621a725edda7ca923381612e500"
+      url "https://nexus.co-workerhou.se/repository/raw-tool-releases/homebrew/cli/pipesynth/0.0.7-4/pipesynth_darwin_arm64.tar.gz", using: CurlDownloadStrategy
+      sha256 "e86f89b188ccddc2784e68c422e78ccbe63aa7036ef0b4a2f22f53503a236f2d"
 
       def install
         bin.install "pipesynth"
@@ -16,8 +16,8 @@ class PipesynthNightly < Formula
 
   on_linux do
     on_arm do
-      url "https://nexus.co-workerhou.se/repository/raw-tool-releases/homebrew/cli/pipesynth/0.0.6-3/pipesynth_linux_arm64.tar.gz", using: CurlDownloadStrategy
-      sha256 "84dc7918da4ae0c12bcc4c2419c8579b7ce33d4b8c47527b71d497fe16d9fd87"
+      url "https://nexus.co-workerhou.se/repository/raw-tool-releases/homebrew/cli/pipesynth/0.0.7-4/pipesynth_linux_arm64.tar.gz", using: CurlDownloadStrategy
+      sha256 "ca8ebaba9df11e6f832ec4e5a439f2bebe1f06a4f55498a47111c2634ecdc679"
 
       def install
         bin.install "pipesynth"
