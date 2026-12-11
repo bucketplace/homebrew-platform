@@ -1,21 +1,21 @@
 class AapNightly < Formula
   desc "Agentic AI Platform CLI"
   homepage "https://github.com/bucketplace"
-  version "0.0.5-12"
+  version "0.0.6-13"
   depends_on "bucketplace/platform/mortar"
 
   on_macos do
     on_arm do
-      url "https://nexus.co-workerhou.se/repository/raw-tool-releases/homebrew/cli/aap/0.0.5-12/aap_0.0.5-12_darwin_arm64.tar.gz", using: CurlDownloadStrategy
-      sha256 "4e816f20e02a25e2e04fdaab40921407ade7b74d0bc5a65f040408070a7a4b51"
+      url "https://nexus.co-workerhou.se/repository/raw-tool-releases/homebrew/cli/aap/0.0.6-13/aap_0.0.6-13_darwin_arm64.tar.gz", using: CurlDownloadStrategy
+      sha256 "9d661524be0dd359ac47f39185354b015ff9502e79529a9dd2cbcdbf0daee41a"
 
       def install
         bin.install "aap"
       end
     end
     on_intel do
-      url "https://nexus.co-workerhou.se/repository/raw-tool-releases/homebrew/cli/aap/0.0.5-12/aap_0.0.5-12_darwin_amd64.tar.gz", using: CurlDownloadStrategy
-      sha256 "5dc51e58fa00fc1fb28e612e0ba524877911b5a8b6ec20e6dbb9ee21c065490c"
+      url "https://nexus.co-workerhou.se/repository/raw-tool-releases/homebrew/cli/aap/0.0.6-13/aap_0.0.6-13_darwin_amd64.tar.gz", using: CurlDownloadStrategy
+      sha256 "830991255f1aee84ae4252cc619538a75d44b2064988df44812f4031df9aa3d3"
 
       def install
         bin.install "aap"
@@ -25,16 +25,16 @@ class AapNightly < Formula
 
   on_linux do
     on_intel do
-      url "https://nexus.co-workerhou.se/repository/raw-tool-releases/homebrew/cli/aap/0.0.5-12/aap_0.0.5-12_linux_amd64.tar.gz", using: CurlDownloadStrategy
-      sha256 "397b8d1bbc352ceaddf9f27133581b0fa9df1b452a985a0c5b7c4f3b47861c89"
+      url "https://nexus.co-workerhou.se/repository/raw-tool-releases/homebrew/cli/aap/0.0.6-13/aap_0.0.6-13_linux_amd64.tar.gz", using: CurlDownloadStrategy
+      sha256 "c64ce7fcd39527199c2ad1d7e94cbb305f69d8933ac8206014c3b631cee14bd5"
 
       def install
         bin.install "aap"
       end
     end
     on_arm do
-      url "https://nexus.co-workerhou.se/repository/raw-tool-releases/homebrew/cli/aap/0.0.5-12/aap_0.0.5-12_linux_arm64.tar.gz", using: CurlDownloadStrategy
-      sha256 "4bdb8231663a732882e45384d4b615561ac3e7247bd7d17f2a74de7a0dcfce4f"
+      url "https://nexus.co-workerhou.se/repository/raw-tool-releases/homebrew/cli/aap/0.0.6-13/aap_0.0.6-13_linux_arm64.tar.gz", using: CurlDownloadStrategy
+      sha256 "5475751be9f735d2565bf540eae9647853b8c7361c3cfdc8d38fb74833fe2be9"
 
       def install
         bin.install "aap"
